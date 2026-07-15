@@ -1,0 +1,9 @@
+# Local working files — not part of the deployed site
+assets.images/
+.claude/
+Cine.Carlos/
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store

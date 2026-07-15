@@ -1,0 +1,2390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Carlos Ordonez — Los Angeles-based Film Producer, Editor, and Photographer. Credits include Disney, Paramount, Universal Studios, and award-winning independent films.">
+  <title>Carlos Ordonez | Photography · Producing · Editing</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E">
+
+  <!-- Social sharing preview (Open Graph) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Carlos Ordonez | Photography · Producing · Editing">
+  <meta property="og:description" content="Los Angeles-based Film Producer, Editor, and Photographer. Let's solve the puzzle.">
+  <meta property="og:image" content="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_1200/v1783897060/IMG_2221_xwcap2.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ─────────────────────────────────────────
+       RESET & ROOT
+    ───────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy-deep:   #020610;
+      --navy-bg:     #050D1C;
+      --navy-alt:    #081426;
+      --navy-card:   #0C1B33;
+      --navy-hover:  #14274A;
+      --gold:        #C4A253;
+      --gold-light:  #DBBF7C;
+      --gold-pale:   #EEDCA6;
+      --gold-dark:   #8B7133;
+      --white:       #FFFFFF;
+      --off-white:   #E9E5DB;
+      --text-sec:    #8595AC;
+      --text-ter:    #4A5A70;
+      --border:      rgba(196,162,83,0.18);
+      --border-hi:   rgba(196,162,83,0.45);
+      --nav-h:       68px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--navy-bg);
+      color: var(--off-white);
+      font-family: 'Inter', sans-serif;
+      font-weight: 400;
+      line-height: 1.75;
+      overflow-x: hidden;
+    }
+
+    /* ─── SCROLLBAR ─── */
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: var(--navy-deep); }
+    ::-webkit-scrollbar-thumb { background: var(--gold-dark); border-radius: 3px; }
+    ::selection { background: var(--gold); color: var(--navy-deep); }
+
+    /* ─────────────────────────────────────────
+       TYPOGRAPHY
+    ───────────────────────────────────────── */
+    h1, h2, h3, h4 { font-family: 'Cinzel', serif; line-height: 1.15; }
+
+    .eyebrow {
+      display: block;
+      font-family: 'Inter', sans-serif;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 1.25rem;
+    }
+
+    .gold-rule {
+      width: 52px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      margin-bottom: 2rem;
+    }
+
+    p { color: var(--text-sec); font-size: 0.95rem; }
+    p strong { color: var(--off-white); font-weight: 500; }
+
+    /* ─────────────────────────────────────────
+       BUTTONS
+    ───────────────────────────────────────── */
+    .btn {
+      display: inline-block;
+      padding: 13px 30px;
+      font-family: 'Inter', sans-serif;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-gold  { background: var(--gold); color: var(--navy-deep); }
+    .btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(196,162,83,0.25); }
+    .btn-outline { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
+    .btn-outline:hover { background: rgba(196,162,83,0.09); transform: translateY(-2px); }
+
+    /* ─────────────────────────────────────────
+       NAVIGATION
+    ───────────────────────────────────────── */
+    #navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 200;
+      height: var(--nav-h);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 6%;
+      transition: background 0.35s, box-shadow 0.35s;
+    }
+    #navbar.scrolled {
+      background: rgba(5,13,28,0.97);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 1px 0 var(--border);
+    }
+
+    .nav-logo {
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--white);
+      text-decoration: none;
+      letter-spacing: 0.06em;
+    }
+    .nav-logo .dot { color: var(--gold); }
+
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-sec);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--gold); }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 6px;
+    }
+    .hamburger span {
+      width: 24px; height: 2px;
+      background: var(--off-white);
+      display: block;
+      transition: all 0.3s;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Full-screen mobile menu */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 190;
+      background: rgba(2,6,16,0.98);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2.5rem;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.8rem, 7vw, 2.8rem);
+      color: var(--off-white);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .mobile-menu a:hover { color: var(--gold); }
+    .mobile-menu .mobile-cas {
+      font-size: 0.9rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+    }
+
+    /* ─────────────────────────────────────────
+       SECTIONS
+    ───────────────────────────────────────── */
+    section { padding: 110px 6%; }
+    section.alt { background: var(--navy-alt); }
+    .container { max-width: 1200px; margin: 0 auto; }
+
+    /* ─────────────────────────────────────────
+       HERO / WELCOME
+    ───────────────────────────────────────── */
+    #welcome {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: calc(var(--nav-h) + 70px) 6% 100px;
+      background: var(--navy-deep);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Radial glow */
+    #welcome::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 35%, rgba(196,162,83,0.07) 0%, transparent 65%),
+        radial-gradient(ellipse 40% 30% at 80% 80%, rgba(9,20,40,0.65) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .hero-inner { position: relative; z-index: 1; max-width: 860px; }
+
+    .hero-pre {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.38em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      opacity: 0;
+      animation: fadeUp 0.8s ease 0.1s forwards;
+    }
+
+    .hero-name {
+      font-size: clamp(2.5rem, 8vw, 6rem);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.08;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+      opacity: 0;
+      animation: fadeUp 0.9s ease 0.3s forwards;
+    }
+    .hero-name em {
+      font-style: normal;
+      color: var(--gold-light);
+    }
+
+    .hero-divider {
+      width: 0;
+      max-width: 380px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold) 40%, var(--gold-light) 60%, transparent);
+      margin: 1.6rem auto;
+      animation: expandLine 1.2s cubic-bezier(0.4,0,0.2,1) 0.7s forwards;
+    }
+
+    .hero-sub {
+      font-family: 'Inter', sans-serif;
+      font-size: clamp(0.78rem, 1.8vw, 0.95rem);
+      font-weight: 300;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text-sec);
+      margin-bottom: 1.1rem;
+      opacity: 0;
+      animation: fadeUp 0.8s ease 1s forwards;
+    }
+
+    .hero-slogan {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.05rem, 2.6vw, 1.6rem);
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--gold-light);
+      margin-bottom: 2.4rem;
+      opacity: 0;
+      animation: fadeUp 0.8s ease 1.2s forwards;
+    }
+    .hero-sub strong { color: var(--off-white); font-weight: 500; }
+
+    .hero-btns {
+      display: inline-flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      opacity: 0;
+      animation: fadeUp 0.8s ease 1.4s forwards;
+    }
+
+    /* Scroll cue */
+    .scroll-cue {
+      position: absolute;
+      bottom: 36px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-ter);
+      font-size: 9.5px;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      z-index: 1;
+    }
+    .scroll-line {
+      width: 1px;
+      height: 44px;
+      background: linear-gradient(to bottom, var(--gold) 0%, transparent 100%);
+      animation: pulse 2.2s ease-in-out infinite;
+    }
+
+    /* Hero keyframes */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(22px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes expandLine {
+      from { width: 0; }
+      to   { width: 380px; }
+    }
+    @keyframes pulse {
+      0%,100% { opacity: 0.25; }
+      50%     { opacity: 1; }
+    }
+
+    /* ─────────────────────────────────────────
+       ABOUT
+    ───────────────────────────────────────── */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 5fr 7fr;
+      gap: 5rem;
+      align-items: start;
+    }
+
+    .about-img-wrap { position: relative; }
+
+    /* decorative offset frame goes first in DOM, image second */
+    .about-frame {
+      position: absolute;
+      top: -14px; right: -14px;
+      bottom: 14px; left: 14px;
+      border: 1px solid var(--border-hi);
+      border-radius: 2px;
+      pointer-events: none;
+    }
+
+    .about-photo {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 3/4;
+      background: var(--navy-card);
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      overflow: hidden;
+    }
+    /* Placeholder gradient sheen */
+    .about-photo::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(145deg, rgba(196,162,83,0.04) 0%, transparent 60%);
+    }
+    .about-photo-label {
+      position: relative;
+      z-index: 1;
+      color: var(--text-ter);
+      font-size: 12px;
+      font-style: italic;
+      line-height: 1.6;
+    }
+    .about-photo-label span {
+      display: block;
+      font-size: 10px;
+      color: var(--text-ter);
+      margin-top: 8px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    /* Real portrait image (replaces the placeholder block) */
+    img.about-photo {
+      padding: 0;
+      display: block;
+      object-fit: cover;
+    }
+
+    .about-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 1.5rem;
+    }
+    .pill {
+      padding: 4px 13px;
+      border: 1px solid var(--border-hi);
+      border-radius: 50px;
+      font-size: 11.5px;
+      color: var(--gold-light);
+      font-family: 'Inter', sans-serif;
+      letter-spacing: 0.05em;
+    }
+
+    .about-body p { margin-bottom: 1.1rem; }
+
+    /* ─────────────────────────────────────────
+       WORK CARDS (Editing + Producing)
+    ───────────────────────────────────────── */
+    .works-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 20px;
+      margin-top: 2.5rem;
+    }
+
+    .card {
+      background: var(--navy-card);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      overflow: hidden;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-7px);
+      border-color: var(--border-hi);
+      box-shadow: 0 24px 48px rgba(0,0,0,0.5);
+    }
+
+    .card-media {
+      width: 100%;
+      aspect-ratio: 16/9;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .card-media::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, var(--navy-card) 0%, transparent 55%);
+      pointer-events: none;
+    }
+    /* Video preview cards — clean frame, no gradient over the player */
+    .card-media.has-video { background: #000; }
+    .card-media.has-video::after { display: none; }
+    .card-media iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Thumbnail-first video: shows the poster, loads the player on tap */
+    .video-lite { cursor: pointer; }
+    .video-thumb {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .video-lite:hover .video-thumb { transform: scale(1.04); }
+    .play-badge {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      background: rgba(2,6,16,0.72);
+      border: 1px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.25s ease, transform 0.25s ease;
+      pointer-events: none;
+      z-index: 1;
+    }
+    .play-badge::after {
+      content: '';
+      border-left: 15px solid var(--gold);
+      border-top: 9px solid transparent;
+      border-bottom: 9px solid transparent;
+      margin-left: 4px;
+    }
+    .video-lite:hover .play-badge {
+      background: rgba(196,162,83,0.3);
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+
+    /* Fine print under the editing reel — more work on socials */
+    .edit-more {
+      text-align: center;
+      margin-top: 2.5rem;
+    }
+    .edit-more-note {
+      font-size: 12.5px;
+      color: var(--text-ter);
+      font-style: italic;
+      margin-bottom: 1rem;
+    }
+    .card-media-title {
+      position: relative;
+      z-index: 1;
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      text-align: center;
+      padding: 0 16px;
+    }
+
+    .card-body { padding: 1.2rem; }
+    .card-role {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .card-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+    .card-desc { font-size: 13px; line-height: 1.65; }
+    .card-award {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 10px;
+      font-size: 11.5px;
+      color: var(--gold-light);
+      font-weight: 500;
+    }
+    .card-award::before { content: '★'; color: var(--gold); }
+
+    /* ─────────────────────────────────────────
+       PHOTOGRAPHY
+    ───────────────────────────────────────── */
+    .photo-cat { margin-top: 0.5rem; }
+    .photo-cat[hidden] { display: none; }
+
+    /* Category tabs */
+    .photo-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 2.5rem;
+    }
+    .photo-tab {
+      padding: 9px 22px;
+      background: transparent;
+      border: 1px solid var(--border-hi);
+      border-radius: 50px;
+      color: var(--text-sec);
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .photo-tab:hover { color: var(--gold-light); border-color: var(--gold); }
+    .photo-tab.active { background: var(--gold); border-color: var(--gold); color: var(--navy-deep); }
+    .photo-tab .count { opacity: 0.65; margin-left: 5px; }
+
+    /* Photo carousel — each slide keeps the photo's true aspect ratio
+       (fixed height, width follows the image) */
+    .carousel-track.photo-track { padding: 1.5rem 50%; gap: 20px; }
+    .photo-slide {
+      flex: 0 0 auto;
+      height: 430px;
+      scroll-snap-align: center;
+      background: var(--navy-card);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      overflow: hidden;
+      opacity: 0.45;
+      transform: scale(0.92);
+      transition: opacity 0.3s ease, transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .photo-slide.centered {
+      opacity: 1;
+      transform: scale(1);
+      border-color: var(--border-hi);
+      box-shadow: 0 24px 48px rgba(0,0,0,0.55);
+    }
+    .photo-slide img {
+      display: block;
+      height: 100%;
+      width: auto;
+      max-width: 86vw;
+      object-fit: cover;
+    }
+
+    /* Background gradients for placeholder tiles */
+    .bg-1 { background: linear-gradient(135deg, #091528 0%, #16294A 100%); }
+    .bg-2 { background: linear-gradient(135deg, #120E24 0%, #241C46 100%); }
+    .bg-3 { background: linear-gradient(135deg, #08170F 0%, #123020 100%); }
+    .bg-4 { background: linear-gradient(135deg, #1C0C0C 0%, #3A1717 100%); }
+    .bg-5 { background: linear-gradient(135deg, #0A1A14 0%, #14372A 100%); }
+    .bg-6 { background: linear-gradient(135deg, #16110A 0%, #2E2413 100%); }
+    .bg-7 { background: linear-gradient(135deg, #0A1428 0%, #142443 100%); }
+    .bg-8 { background: linear-gradient(135deg, #190B19 0%, #301630 100%); }
+    .bg-9 { background: linear-gradient(135deg, #0A181C 0%, #142A32 100%); }
+
+    /* ─────────────────────────────────────────
+       CONTACT
+    ───────────────────────────────────────── */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 5fr 7fr;
+      gap: 5rem;
+      align-items: start;
+    }
+
+    .contact-info-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.4rem;
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+    .contact-info p { margin-bottom: 1.75rem; }
+
+    .contact-links { display: flex; flex-direction: column; gap: 12px; }
+    .contact-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-sec);
+      font-size: 13.5px;
+      transition: color 0.2s;
+    }
+    .contact-link:hover { color: var(--gold); }
+    .contact-icon {
+      width: 38px; height: 38px;
+      flex-shrink: 0;
+      background: var(--navy-card);
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      transition: border-color 0.2s;
+    }
+    .contact-link:hover .contact-icon { border-color: var(--gold-dark); }
+
+    /* Form */
+    .form-group { margin-bottom: 1.1rem; }
+    .form-label {
+      display: block;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 7px;
+    }
+    .form-input, .form-textarea, .form-select {
+      width: 100%;
+      background: var(--navy-card);
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      padding: 12px 15px;
+      color: var(--off-white);
+      font-family: 'Inter', sans-serif;
+      font-size: 13.5px;
+      outline: none;
+      transition: border-color 0.2s, background 0.2s;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+    .form-input::placeholder, .form-textarea::placeholder { color: var(--text-ter); }
+    .form-input:focus, .form-textarea:focus, .form-select:focus { border-color: var(--gold); background: var(--navy-hover); }
+    .form-textarea { min-height: 130px; resize: vertical; }
+    .form-select { cursor: pointer; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23C8A84B' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 36px; }
+
+    /* ─────────────────────────────────────────
+       FEEDBACK
+    ───────────────────────────────────────── */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-top: 2.5rem;
+    }
+
+    .testimonial {
+      background: var(--navy-card);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 1.75rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .testimonial::before {
+      content: '\201C';
+      font-family: 'Cinzel', serif;
+      font-size: 6rem;
+      color: var(--gold);
+      opacity: 0.1;
+      position: absolute;
+      top: 6px; left: 16px;
+      line-height: 1;
+      pointer-events: none;
+    }
+    .testimonial-text {
+      font-size: 13.5px;
+      font-style: italic;
+      line-height: 1.75;
+      margin-bottom: 1.25rem;
+      position: relative;
+      z-index: 1;
+    }
+    .testimonial-author { font-size: 13px; font-weight: 600; color: var(--off-white); }
+    .testimonial-role { font-size: 11.5px; color: var(--gold); margin-top: 3px; }
+
+    .feedback-form-wrap {
+      max-width: 580px;
+      margin: 3rem auto 0;
+      background: var(--navy-card);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 2rem 2rem;
+    }
+    .feedback-form-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.3rem;
+      color: var(--white);
+      margin-bottom: 1.5rem;
+    }
+
+    /* ─────────────────────────────────────────
+       CAS SHOWCASE
+    ───────────────────────────────────────── */
+    #cas { background: var(--navy-deep); }
+
+    .cas-wrap {
+      border: 1px solid var(--border-hi);
+      border-radius: 4px;
+      padding: 4.5rem 3rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .cas-wrap::before {
+      content: '';
+      position: absolute;
+      top: -40%; left: -10%;
+      width: 50%; height: 180%;
+      background: radial-gradient(ellipse, rgba(196,162,83,0.06) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .cas-wrap::after {
+      content: '';
+      position: absolute;
+      bottom: -40%; right: -10%;
+      width: 40%; height: 140%;
+      background: radial-gradient(ellipse, rgba(196,162,83,0.04) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .cas-logo {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(3rem, 8vw, 5.5rem);
+      font-weight: 900;
+      color: var(--gold);
+      letter-spacing: 0.2em;
+      line-height: 1;
+      position: relative;
+      z-index: 1;
+    }
+    .cas-full-name {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin: 8px 0 0;
+      position: relative;
+      z-index: 1;
+    }
+    .cas-divider {
+      width: 180px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 1.75rem auto;
+      position: relative;
+      z-index: 1;
+    }
+    .cas-tagline {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      letter-spacing: 0.04em;
+      color: var(--text-sec);
+      max-width: 580px;
+      margin: 0 auto 0.75rem;
+      position: relative;
+      z-index: 1;
+    }
+    .cas-desc {
+      max-width: 680px;
+      margin: 0 auto 2.5rem;
+      font-size: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .cas-services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 14px;
+      margin: 0 0 2.5rem;
+      text-align: left;
+      position: relative;
+      z-index: 1;
+    }
+    .cas-service {
+      padding: 1.2rem;
+      background: rgba(255,255,255,0.025);
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .cas-service:hover {
+      border-color: var(--gold-dark);
+      background: rgba(196,162,83,0.04);
+    }
+    .cas-service-name {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--off-white);
+      margin-bottom: 4px;
+    }
+    .cas-service-desc { font-size: 12px; line-height: 1.55; }
+
+    /* ─────────────────────────────────────────
+       FOOTER
+    ───────────────────────────────────────── */
+    footer {
+      background: var(--navy-deep);
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 6%;
+    }
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+    .footer-name {
+      font-family: 'Cinzel', serif;
+      font-size: 1.1rem;
+      color: var(--gold);
+    }
+    .footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem 2rem; list-style: none; }
+    .footer-nav a {
+      font-size: 11px;
+      color: var(--text-ter);
+      text-decoration: none;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .footer-nav a:hover { color: var(--gold); }
+    .footer-copy { font-size: 11.5px; color: var(--text-ter); text-align: center; }
+
+    /* ─────────────────────────────────────────
+       SCROLL REVEAL
+    ───────────────────────────────────────── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+    .reveal-d1 { transition-delay: 0.1s; }
+    .reveal-d2 { transition-delay: 0.2s; }
+    .reveal-d3 { transition-delay: 0.3s; }
+    .reveal-d4 { transition-delay: 0.4s; }
+
+    /* ─────────────────────────────────────────
+       TOAST
+    ───────────────────────────────────────── */
+    .toast {
+      position: fixed;
+      bottom: 28px; right: 28px;
+      z-index: 500;
+      background: var(--gold);
+      color: var(--navy-deep);
+      padding: 13px 22px;
+      border-radius: 2px;
+      font-size: 13px;
+      font-weight: 600;
+      transform: translateY(80px);
+      opacity: 0;
+      transition: all 0.4s ease;
+      pointer-events: none;
+    }
+    .toast.show { transform: translateY(0); opacity: 1; }
+
+    /* ─────────────────────────────────────────
+       NAV SOCIAL TICKERS
+    ───────────────────────────────────────── */
+    .nav-right { display: flex; align-items: center; gap: 18px; }
+    .nav-socials { display: flex; align-items: center; gap: 14px; }
+    .nav-socials a { color: var(--text-sec); display: flex; transition: color 0.2s, transform 0.2s; }
+    .nav-socials a:hover { color: var(--gold); transform: translateY(-2px); }
+    .nav-socials svg { width: 16px; height: 16px; }
+
+    /* Section title icon (Editing) */
+    .title-icon { width: 0.7em; height: 0.7em; color: var(--gold); margin-right: 12px; }
+
+    /* ─────────────────────────────────────────
+       SOCIALS / CONNECT SECTION
+    ───────────────────────────────────────── */
+    .socials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 16px;
+      margin-top: 2.5rem;
+    }
+    .social-card {
+      background: var(--navy-card);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 1.9rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .social-card:hover {
+      transform: translateY(-7px);
+      border-color: var(--border-hi);
+      box-shadow: 0 24px 48px rgba(0,0,0,0.5);
+    }
+    .social-card svg { width: 28px; height: 28px; color: var(--gold); transition: transform 0.3s ease; }
+    .social-card:hover svg { transform: scale(1.12); }
+    .social-card-name { font-family: 'Cinzel', serif; font-size: 1.15rem; color: var(--white); }
+    .social-card-handle { font-size: 12px; color: var(--text-sec); letter-spacing: 0.05em; transition: color 0.2s; }
+    .social-card:hover .social-card-handle { color: var(--gold-light); }
+
+    /* Mobile menu socials row */
+    .mobile-menu { gap: 2rem; }
+    .mobile-socials { display: flex; gap: 1.75rem; margin-top: 0.75rem; }
+    .mobile-socials a { color: var(--text-sec); transition: color 0.2s; }
+    .mobile-socials a:hover { color: var(--gold); }
+    .mobile-socials svg { width: 22px; height: 22px; }
+
+    @media (max-width: 768px) {
+      .nav-right { gap: 12px; }
+      .nav-socials { gap: 11px; }
+      .nav-socials svg { width: 15px; height: 15px; }
+    }
+    @media (max-width: 380px) {
+      .nav-socials { display: none; } /* icons still available in the mobile menu */
+    }
+
+    /* ─────────────────────────────────────────
+       INTRO — FILM CAMERA (scroll to roll)
+    ───────────────────────────────────────── */
+    .intro-wrap { height: 115vh; background: var(--navy-deep); position: relative; }
+    .intro-sticky {
+      position: sticky; top: 0; height: 100vh;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 2.25rem; overflow: hidden;
+    }
+    .intro-slate { width: min(340px, 72vw); color: var(--gold); will-change: transform; }
+    .intro-flash {
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 65% 45% at 50% 45%, rgba(196,162,83,0.5) 0%, transparent 70%);
+      opacity: 0;
+      pointer-events: none;
+    }
+    .intro-cue {
+      display: flex; flex-direction: column; align-items: center; gap: 12px;
+      font-size: 10px; font-weight: 600; letter-spacing: 0.32em;
+      text-transform: uppercase; color: var(--text-sec);
+    }
+
+    /* ─────────────────────────────────────────
+       EDITING CAROUSEL (swipe, centered card)
+    ───────────────────────────────────────── */
+    .carousel { position: relative; margin-top: 2.5rem; }
+    .carousel-track {
+      display: flex; gap: 24px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding: 1.5rem calc(50% - 160px);
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+    .carousel-track::-webkit-scrollbar { display: none; }
+    .carousel-track .card {
+      flex: 0 0 320px;
+      scroll-snap-align: center;
+      opacity: 0.4;
+      transform: scale(0.88);
+    }
+    .carousel-track .card.centered {
+      opacity: 1;
+      transform: scale(1);
+      border-color: var(--border-hi);
+      box-shadow: 0 24px 48px rgba(0,0,0,0.55);
+    }
+    .car-arrow {
+      position: absolute; top: 50%;
+      transform: translateY(-50%);
+      z-index: 5;
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: var(--navy-card);
+      border: 1px solid var(--border-hi);
+      color: var(--gold);
+      font-size: 24px; line-height: 1;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .car-arrow:hover { background: var(--navy-hover); border-color: var(--gold); }
+    .car-prev { left: -4px; }
+    .car-next { right: -4px; }
+
+    /* ─────────────────────────────────────────
+       UPCOMING PROJECTS
+    ───────────────────────────────────────── */
+    .upcoming-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 2.5rem;
+    }
+    .up-card {
+      background: var(--navy-card);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 2.5rem 1.75rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .up-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .up-card:hover {
+      transform: translateY(-7px);
+      border-color: var(--border-hi);
+      box-shadow: 0 24px 48px rgba(0,0,0,0.5);
+    }
+    .up-icon { display: flex; justify-content: center; margin-bottom: 1.1rem; }
+    .up-icon svg { width: 46px; height: 46px; color: var(--gold); }
+    .up-status {
+      display: inline-block;
+      font-size: 10px; font-weight: 600;
+      letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid var(--border-hi);
+      border-radius: 50px;
+      padding: 4px 14px;
+      margin-bottom: 1rem;
+    }
+    .up-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.55rem;
+      color: var(--white);
+      letter-spacing: 0.06em;
+      margin-bottom: 0.6rem;
+    }
+    .up-desc { font-size: 13.5px; max-width: 380px; margin: 0 auto; }
+
+    @media (max-width: 768px) {
+      .carousel-track { padding: 1.5rem calc(50% - 39vw); }
+      .carousel-track .card { flex: 0 0 78vw; }
+      .car-arrow { display: none; }
+    }
+
+    /* ─────────────────────────────────────────
+       SECTION TRANSITIONS (fast, scroll-driven)
+    ───────────────────────────────────────── */
+    .divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      padding: 0 6% 62px;
+      margin-top: -48px;
+      background: var(--navy-bg);
+      overflow: hidden;
+    }
+    .divider.alt  { background: var(--navy-alt); }
+    .divider.deep { background: var(--navy-deep); }
+
+    .d-line {
+      height: 1px;
+      width: 0;
+      background: linear-gradient(90deg, transparent, var(--gold-dark));
+      transition: width 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .d-line:last-child { background: linear-gradient(90deg, var(--gold-dark), transparent); }
+    .divider.in .d-line { width: min(170px, 26vw); }
+
+    .d-reel {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      color: var(--gold);
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      will-change: transform;
+    }
+    .divider.in .d-reel { opacity: 1; }
+
+    /* ─────────────────────────────────────────
+       BOOKING (Calendly)
+    ───────────────────────────────────────── */
+    .booking-wrap {
+      margin-top: 4rem;
+      padding-top: 3rem;
+      border-top: 1px solid var(--border);
+    }
+    .booking-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.4rem;
+      letter-spacing: 0.06em;
+      color: var(--white);
+      margin-bottom: 0.5rem;
+      text-align: center;
+    }
+    .booking-note {
+      text-align: center;
+      font-size: 13px;
+      margin-bottom: 1.75rem;
+    }
+
+    /* ─────────────────────────────────────────
+       CAROUSEL CONTROLS (auto-rotate + manual)
+    ───────────────────────────────────────── */
+    .car-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 0.75rem;
+    }
+    .car-play {
+      width: 26px; height: 26px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      border: 1px solid var(--border-hi);
+      background: transparent;
+      cursor: pointer;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .car-play:hover { background: var(--navy-hover); border-color: var(--gold); }
+    .car-play span { display: block; width: 2px; height: 9px; background: var(--gold); }
+    .car-play.paused span:first-child {
+      width: 0; height: 0; background: transparent;
+      border-top: 5px solid transparent;
+      border-bottom: 5px solid transparent;
+      border-left: 8px solid var(--gold);
+      margin-left: 2px;
+    }
+    .car-play.paused span:last-child { display: none; }
+
+    .car-dots { display: flex; align-items: center; gap: 8px; }
+    .car-dot {
+      width: 7px; height: 7px;
+      border: none; padding: 0;
+      border-radius: 50%;
+      background: var(--text-ter);
+      cursor: pointer;
+      transition: width 0.3s ease, background 0.3s ease, border-radius 0.3s ease;
+    }
+    .car-dot:hover { background: var(--gold-dark); }
+    .car-dot.active { width: 22px; border-radius: 4px; background: var(--gold); }
+
+    /* ─────────────────────────────────────────
+       RESPONSIVE
+    ───────────────────────────────────────── */
+    @media (max-width: 1024px) {
+      .about-grid   { grid-template-columns: 1fr; gap: 3rem; }
+      .about-img-wrap { max-width: 360px; margin: 0 auto; }
+      .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .cas-wrap     { padding: 3rem 1.75rem; }
+    }
+
+    @media (max-width: 768px) {
+      section { padding: 80px 5%; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+
+      .carousel-track.photo-track { padding: 1.25rem 50%; }
+      .photo-slide { height: 320px; }
+
+      .works-grid { grid-template-columns: 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .cas-services { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 480px) {
+      :root { --nav-h: 60px; }
+      section { padding: 65px 4.5%; }
+
+      .photo-slide { height: 250px; }
+
+      .cas-services { grid-template-columns: 1fr; }
+      .hero-btns   { flex-direction: column; align-items: center; }
+      .feedback-form-wrap { padding: 1.5rem; }
+
+      .footer-nav  { gap: 1rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+<!--
+  CINE.CARLOS — FINAL PORT
+  All links, photos, videos, forms (Formspree), and booking (Calendly)
+  are wired to Carlos's real accounts. To update content, search for the
+  section name (EDITING, PHOTOGRAPHY, CONTACT...) and edit in place.
+
+  GOING LIVE · GitHub to Cloudflare Pages
+    1. Rename this file to index.html at the repo root
+    2. git init && git add . && git commit -m "launch"
+    3. Push to GitHub, then Cloudflare > Workers & Pages > Create >
+       Pages > Connect to Git > no build command > output "/" > Deploy
+-->
+
+<!-- ─── TOAST ─── -->
+<div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+<!-- ─────────────────────────────────────────
+     NAVIGATION
+───────────────────────────────────────── -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <a href="#welcome" class="nav-logo">Cine<span class="dot">.</span>Carlos</a>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#editing">Editing</a></li>
+    <li><a href="#producing">Producing</a></li>
+    <li><a href="#photography">Photography</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#cas">CAS</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <div class="nav-socials" aria-label="Social media">
+      <a href="https://instagram.com/cine.carlos" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+      <a href="https://www.youtube.com/@Cine.Carlos" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"></path></svg></a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+  <a href="#editing"     class="mobile-link">Editing</a>
+  <a href="#producing"   class="mobile-link">Producing</a>
+  <a href="#photography" class="mobile-link">Photography</a>
+  <a href="#contact"     class="mobile-link">Contact</a>
+  <a href="#about"       class="mobile-link">About</a>
+  <a href="#feedback"    class="mobile-link">Feedback</a>
+  <a href="#cas"         class="mobile-link mobile-cas">CAS Agency</a>
+  <div class="mobile-socials" aria-label="Social media">
+    <a href="https://instagram.com/cine.carlos" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+    <a href="https://www.youtube.com/@Cine.Carlos" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"></path></svg></a>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     0. INTRO — FILM SLATE (claps shut on scroll)
+════════════════════════════════════════════ -->
+<div class="intro-wrap" id="intro">
+  <div class="intro-sticky">
+    <div class="intro-flash" aria-hidden="true"></div>
+
+    <svg class="intro-slate" viewBox="0 -78 400 372" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" aria-label="Film slate">
+
+      <!-- clapper stick — hinged at the left, snaps shut as you scroll -->
+      <g class="clapper-arm">
+        <rect x="58" y="72" width="284" height="32" rx="5"></rect>
+        <line x1="78"  y1="104" x2="94"  y2="72"></line>
+        <line x1="116" y1="104" x2="132" y2="72"></line>
+        <line x1="154" y1="104" x2="170" y2="72"></line>
+        <line x1="192" y1="104" x2="208" y2="72"></line>
+        <line x1="230" y1="104" x2="246" y2="72"></line>
+        <line x1="268" y1="104" x2="284" y2="72"></line>
+        <line x1="306" y1="104" x2="322" y2="72"></line>
+      </g>
+
+      <!-- slate body -->
+      <rect x="58" y="110" width="284" height="172" rx="8"></rect>
+
+      <!-- striped strip along the top of the body -->
+      <line x1="58"  y1="142" x2="342" y2="142"></line>
+      <line x1="78"  y1="142" x2="94"  y2="110"></line>
+      <line x1="116" y1="142" x2="132" y2="110"></line>
+      <line x1="154" y1="142" x2="170" y2="110"></line>
+      <line x1="192" y1="142" x2="208" y2="110"></line>
+      <line x1="230" y1="142" x2="246" y2="110"></line>
+      <line x1="268" y1="142" x2="284" y2="110"></line>
+      <line x1="306" y1="142" x2="322" y2="110"></line>
+
+      <!-- slate writing -->
+      <text x="200" y="181" text-anchor="middle" font-family="Cinzel, serif" font-size="21" font-weight="700" letter-spacing="2" fill="currentColor" stroke="none">CINE.CARLOS</text>
+
+      <!-- scene / take / roll grid -->
+      <line x1="58"  y1="200" x2="342" y2="200"></line>
+      <line x1="58"  y1="241" x2="342" y2="241"></line>
+      <line x1="152" y1="200" x2="152" y2="282"></line>
+      <line x1="248" y1="200" x2="248" y2="282"></line>
+    </svg>
+
+    <div class="intro-cue">
+      <span>Scroll to Solve the Puzzle</span>
+      <div class="scroll-line"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     1. WELCOME / HERO
+════════════════════════════════════════════ -->
+<section id="welcome" aria-label="Introduction">
+  <div class="hero-inner">
+    <!-- LA phrase above the name — swap this line for any phrase you like -->
+    <p class="hero-pre">Made in the City of Angels</p>
+    <h1 class="hero-name">Carlos<br><em>Ordonez</em></h1>
+    <div class="hero-divider"></div>
+    <p class="hero-sub">
+      <strong>Photography.</strong> &nbsp;
+      <strong>Producing.</strong> &nbsp;
+      <strong>Editing.</strong>
+    </p>
+    <p class="hero-slogan">Let&rsquo;s Solve the Puzzle</p>
+    <div class="hero-btns">
+      <a href="#editing" class="btn btn-gold">View My Work</a>
+      <a href="#contact" class="btn btn-outline">Get In Touch</a>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     2. EDITING
+════════════════════════════════════════════ -->
+<section class="alt" id="editing" aria-label="Editing work">
+  <div class="container">
+    <span class="eyebrow reveal">Post-Production</span>
+    <h2 class="section-title reveal reveal-d1"><svg class="title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><line x1="20" y1="4" x2="8.12" y2="15.88"></line><line x1="14.47" y1="14.48" x2="20" y2="20"></line><line x1="8.12" y1="8.12" x2="12" y2="12"></line></svg>Editing</h2>
+    <div class="gold-rule reveal reveal-d2"></div>
+    <p class="reveal reveal-d2" style="max-width: 580px; margin-bottom: 0;">Carlos approaches editing as storytelling — shaping raw footage into narratives that resonate. The reel rotates on its own &mdash; swipe, tap the arrows, or hit pause to take the wheel. Tap any thumbnail to watch.</p>
+
+    <div class="carousel reveal reveal-d3">
+      <button class="car-arrow car-prev" aria-label="Previous project">&#8249;</button>
+      <div class="carousel-track" id="editTrack">
+      <div class="card">
+        <div class="card-media has-video video-lite" data-video="M3o8I8Q0B0Q" role="button" tabindex="0" aria-label="Play SAVA">
+          <img src="https://i.ytimg.com/vi/M3o8I8Q0B0Q/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/M3o8I8Q0B0Q/hqdefault.jpg'" alt="SAVA — video preview" class="video-thumb" loading="lazy">
+          <span class="play-badge" aria-hidden="true"></span>
+        </div>
+        <div class="card-body">
+          <p class="card-role">Editor</p>
+          <h3 class="card-title">SAVA</h3>
+          <p class="card-desc">Edited content for SAVA, crafting a visual language that matched the brand's identity through deliberate pacing and precise cuts.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-media has-video video-lite" data-video="HFS1orDxpJc" role="button" tabindex="0" aria-label="Play LOSER">
+          <img src="https://i.ytimg.com/vi/HFS1orDxpJc/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/HFS1orDxpJc/hqdefault.jpg'" alt="LOSER — video preview" class="video-thumb" loading="lazy">
+          <span class="play-badge" aria-hidden="true"></span>
+        </div>
+        <div class="card-body">
+          <p class="card-role">Editor · Narrative Film</p>
+          <h3 class="card-title">LOSER</h3>
+          <p class="card-desc">Edited this narrative short, building emotional arcs through precise cuts, rhythm, and purposeful sound design choices.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-media has-video video-lite" data-video="A2X0hO7YitA" role="button" tabindex="0" aria-label="Play EARTH">
+          <img src="https://i.ytimg.com/vi/A2X0hO7YitA/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/A2X0hO7YitA/hqdefault.jpg'" alt="EARTH — video preview" class="video-thumb" loading="lazy">
+          <span class="play-badge" aria-hidden="true"></span>
+        </div>
+        <div class="card-body">
+          <p class="card-role">Editor</p>
+          <h3 class="card-title">EARTH</h3>
+          <p class="card-desc">A visual piece cut with intention — pacing, texture, and sound working together to pull the viewer into the frame.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-media has-video video-lite" data-video="-us5cWWXWvY" role="button" tabindex="0" aria-label="Play Blackseeds">
+          <img src="https://i.ytimg.com/vi/-us5cWWXWvY/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/-us5cWWXWvY/hqdefault.jpg'" alt="Blackseeds — video preview" class="video-thumb" loading="lazy">
+          <span class="play-badge" aria-hidden="true"></span>
+        </div>
+        <div class="card-body">
+          <p class="card-role">Editor · Brand Content</p>
+          <h3 class="card-title">Blackseeds</h3>
+          <p class="card-desc">Short-form brand content for Blackseeds — a tight, rhythmic cut designed to hold attention from the first frame.</p>
+        </div>
+      </div>
+
+      </div>
+      <button class="car-arrow car-next" aria-label="Next project">&#8250;</button>
+    </div>
+
+    <div class="car-controls reveal">
+      <button class="car-play" id="editPlay" aria-label="Pause auto-rotation"><span></span><span></span></button>
+      <div class="car-dots" id="editDots" aria-label="Editing projects"></div>
+    </div>
+
+    <!-- More work lives on socials -->
+    <div class="edit-more reveal">
+      <p class="edit-more-note">Reels, commercial spots, and feature work live on Instagram &amp; YouTube.</p>
+      <a href="https://www.youtube.com/@Cine.Carlos" target="_blank" rel="noopener" class="btn btn-outline">Watch More on YouTube</a>
+    </div>
+  </div>
+</section>
+<div class="divider alt" aria-hidden="true">
+  <span class="d-line"></span>
+  <svg class="d-reel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="2.4"></circle><circle cx="12" cy="5.6" r="1.7"></circle><circle cx="12" cy="18.4" r="1.7"></circle><circle cx="5.6" cy="12" r="1.7"></circle><circle cx="18.4" cy="12" r="1.7"></circle></svg>
+  <span class="d-line"></span>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     3. PRODUCING
+════════════════════════════════════════════ -->
+<section id="producing" aria-label="Producing credits">
+  <div class="container">
+    <span class="eyebrow reveal">Selected Credits</span>
+    <h2 class="section-title reveal reveal-d1">Producing</h2>
+    <div class="gold-rule reveal reveal-d2"></div>
+    <p class="reveal reveal-d2" style="max-width: 580px; margin-bottom: 0;">From award-winning short films to feature productions, here are select credits that represent Carlos's work as a producer — across competitions, agencies, and independent productions.</p>
+
+    <div class="works-grid">
+      <div class="card reveal reveal-d1">
+        <div class="card-media bg-1">
+          <span class="card-media-title">Paletas Calientes</span>
+        </div>
+        <div class="card-body">
+          <p class="card-role">Producer</p>
+          <h3 class="card-title">Paletas Calientes</h3>
+          <p class="card-desc">Short film produced for the Collaborative Filmmaking Competition — a story rooted in culture, community, and LA identity.</p>
+          <span class="card-award">3× Award Winner — CFC</span>
+        </div>
+      </div>
+
+      <div class="card reveal reveal-d2">
+        <div class="card-media bg-2">
+          <span class="card-media-title">Rocketman</span>
+        </div>
+        <div class="card-body">
+          <p class="card-role">Head Producer · JEML Productions</p>
+          <h3 class="card-title">Rocketman</h3>
+          <p class="card-desc">Led full production as Head Producer for JEML Productions, overseeing crew coordination, scheduling, and budget from development through delivery.</p>
+        </div>
+      </div>
+
+      <div class="card reveal reveal-d3">
+        <div class="card-media bg-3">
+          <span class="card-media-title">Evergreen</span>
+        </div>
+        <div class="card-body">
+          <p class="card-role">Associate Producer</p>
+          <h3 class="card-title">Evergreen</h3>
+          <p class="card-desc">Served as Associate Producer, contributing to creative development, logistics, and on-set production support for this narrative feature project.</p>
+        </div>
+      </div>
+
+      <div class="card reveal reveal-d4">
+        <div class="card-media bg-4">
+          <span class="card-media-title">Le Monstre</span>
+        </div>
+        <div class="card-body">
+          <p class="card-role">Producer · 48 Hour Film Project</p>
+          <h3 class="card-title">Le Monstre</h3>
+          <p class="card-desc">Produced this short for the 48 Hour Film Project — managing an entire production cycle from concept to final delivery within 48 hours.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="divider" aria-hidden="true">
+  <span class="d-line"></span>
+  <svg class="d-reel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="2.4"></circle><circle cx="12" cy="5.6" r="1.7"></circle><circle cx="12" cy="18.4" r="1.7"></circle><circle cx="5.6" cy="12" r="1.7"></circle><circle cx="18.4" cy="12" r="1.7"></circle></svg>
+  <span class="d-line"></span>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     4. UPCOMING PROJECTS
+════════════════════════════════════════════ -->
+<section class="alt" id="upcoming" aria-label="Upcoming projects">
+  <div class="container">
+    <span class="eyebrow reveal">On The Horizon</span>
+    <h2 class="section-title reveal reveal-d1">Upcoming Projects</h2>
+    <div class="gold-rule reveal reveal-d2"></div>
+    <p class="reveal reveal-d2" style="max-width: 580px; margin-bottom: 0;">What's next on the slate — projects currently in motion.</p>
+
+    <div class="upcoming-grid">
+      <div class="up-card reveal reveal-d1">
+        <div class="up-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9.2c-.9-1.7-3.4-1.8-4.1.1-.6 1.7 1 3.2 4.1 5.4 3.1-2.2 4.7-3.7 4.1-5.4-.7-1.9-3.2-1.8-4.1-.1z"></path><path d="M3.5 12a8.5 8.5 0 0 1 14-6.4"></path><path d="M20.5 12a8.5 8.5 0 0 1-14 6.4"></path></svg></div>
+        <span class="up-status">In Development</span>
+        <h3 class="up-title">HUG</h3>
+        <p class="up-desc">A new project currently in development. Story details are under wraps — updates coming soon.</p>
+      </div>
+      <div class="up-card reveal reveal-d2">
+        <div class="up-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="4.2" rx="1"></rect><path d="M7.5 4.5l-1.6 4.2M12.8 4.5l-1.6 4.2M18.1 4.5l-1.6 4.2"></path><rect x="3" y="8.7" width="18" height="10.8" rx="1"></rect><text x="12" y="16.3" text-anchor="middle" font-size="6.2" font-weight="700" font-family="Inter, sans-serif" fill="currentColor" stroke="none">48</text></svg></div>
+        <span class="up-status">Returning &middot; Year Two</span>
+        <h3 class="up-title">48 Hour Film Project</h3>
+        <p class="up-desc">Back for a second year — writing, shooting, and delivering a complete film in just 48 hours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="divider alt" aria-hidden="true">
+  <span class="d-line"></span>
+  <svg class="d-reel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="2.4"></circle><circle cx="12" cy="5.6" r="1.7"></circle><circle cx="12" cy="18.4" r="1.7"></circle><circle cx="5.6" cy="12" r="1.7"></circle><circle cx="18.4" cy="12" r="1.7"></circle></svg>
+  <span class="d-line"></span>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     5. PHOTOGRAPHY
+════════════════════════════════════════════ -->
+<section id="photography" aria-label="Photography portfolio">
+  <div class="container">
+    <span class="eyebrow reveal">Visual Portfolio</span>
+    <h2 class="section-title reveal reveal-d1">Photography</h2>
+    <div class="gold-rule reveal reveal-d2"></div>
+    <p class="reveal reveal-d2" style="max-width: 580px; margin-bottom: 0;">Carlos's photography bridges the cinematic and the candid — from the film set to the sidelines, the pit to the pavement. Each collection slides on its own — swipe, tap the arrows, or hit pause to browse at your own pace.</p>
+
+    <div class="photo-tabs reveal reveal-d3" role="tablist" aria-label="Photography categories">
+      <button class="photo-tab active" data-cat="set" role="tab" aria-selected="true">Film Set <span class="count">8</span></button>
+      <button class="photo-tab" data-cat="sports" role="tab" aria-selected="false">Sports <span class="count">12</span></button>
+      <button class="photo-tab" data-cat="concert" role="tab" aria-selected="false">Concerts <span class="count">9</span></button>
+      <button class="photo-tab" data-cat="car" role="tab" aria-selected="false">Cars <span class="count">8</span></button>
+    </div>
+
+    <!-- FILM SET · 8 -->
+    <div class="photo-cat" id="cat-set">
+      <div class="carousel photo-carousel">
+        <button class="car-arrow car-prev" aria-label="Previous photo">&#8249;</button>
+        <div class="carousel-track photo-track">
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_1200/v1782882546/IMG_4323_dpfmmc.jpg" alt="On set — behind the scenes" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782882543/IMG_6640_ehvxqo.jpg" alt="On set — behind the scenes" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782882539/freecompress-IMG_3646_np3t4b.jpg" alt="On set — behind the scenes" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782882538/freecompress-IMG_3559_tjypwe.jpg" alt="On set — behind the scenes" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_1200/v1782882537/freecompress-IMG_5520_pyjhwx.jpg" alt="On set — behind the scenes" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782882535/freecompress-IMG_6530_hizjlo.jpg" alt="On set — behind the scenes" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782882533/freecompress-IMG_4193_clq4dt.jpg" alt="On set — behind the scenes" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782882532/freecompress-IMG_4288_jea5sw.jpg" alt="On set — behind the scenes" loading="lazy"></div>
+        </div>
+        <button class="car-arrow car-next" aria-label="Next photo">&#8250;</button>
+      </div>
+      <div class="car-controls">
+        <button class="car-play" aria-label="Pause auto-rotation"><span></span><span></span></button>
+        <div class="car-dots" aria-label="Film set photos"></div>
+      </div>
+    </div>
+
+    <!-- SPORTS · 12 -->
+    <div class="photo-cat" id="cat-sports" hidden>
+      <div class="carousel photo-carousel">
+        <button class="car-arrow car-prev" aria-label="Previous photo">&#8249;</button>
+        <div class="carousel-track photo-track">
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_1200/v1782881970/freecompress-_DSC5566-11_prdm0t.jpg" alt="Sports photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782881969/freecompress-_DSC4710-129_crpued.jpg" alt="Sports photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782881968/freecompress-_DSC4838-123_ena7qf.jpg" alt="Sports photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782881967/freecompress-_DSC5179-74_jxdecv.jpg" alt="Sports photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880292/USCO-1505_hui5mt.jpg" alt="Sports photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880290/USCO-2267_ejimwh.jpg" alt="Sports photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880288/USCO-1666_vdnjp0.jpg" alt="Sports photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880288/USCO-1747_e5my9l.jpg" alt="Sports photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880286/USCO-2245_i0jpof.jpg" alt="Sports photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880285/USCO-1545_ko2bxs.jpg" alt="Sports photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880283/USCO-2387_hwf5cs.jpg" alt="Sports photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880281/USCO-1986_fdvumr.jpg" alt="Sports photography" loading="lazy"></div>
+        </div>
+        <button class="car-arrow car-next" aria-label="Next photo">&#8250;</button>
+      </div>
+      <div class="car-controls">
+        <button class="car-play" aria-label="Pause auto-rotation"><span></span><span></span></button>
+        <div class="car-dots" aria-label="Sports photos"></div>
+      </div>
+    </div>
+
+    <!-- CONCERTS · 9 -->
+    <div class="photo-cat" id="cat-concert" hidden>
+      <div class="carousel photo-carousel">
+        <button class="car-arrow car-prev" aria-label="Previous photo">&#8249;</button>
+        <div class="carousel-track photo-track">
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_1200/v1782880319/_DSC1689_lxgjol.jpg" alt="Concert photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880319/_DSC1684_p4sgbg.jpg" alt="Concert photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880318/_DSC1667_blqyrr.jpg" alt="Concert photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880317/_DSC0758_mnrv32.jpg" alt="Concert photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880317/_DSC0835_tash2c.jpg" alt="Concert photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880317/_DSC9754_h9ulfu.jpg" alt="Concert photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880316/_DSC1705_xartyf.jpg" alt="Concert photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880316/_DSC1723_cudn5s.jpg" alt="Concert photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880315/_DSC8975_lbnk4e.jpg" alt="Concert photography" loading="lazy"></div>
+        </div>
+        <button class="car-arrow car-next" aria-label="Next photo">&#8250;</button>
+      </div>
+      <div class="car-controls">
+        <button class="car-play" aria-label="Pause auto-rotation"><span></span><span></span></button>
+        <div class="car-dots" aria-label="Concert photos"></div>
+      </div>
+    </div>
+
+    <!-- CARS · 8 -->
+    <div class="photo-cat" id="cat-car" hidden>
+      <div class="carousel photo-carousel">
+        <button class="car-arrow car-prev" aria-label="Previous photo">&#8249;</button>
+        <div class="carousel-track photo-track">
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_1200/v1782880339/_DSC0380_svcwuf.jpg" alt="Automotive photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880339/_DSC0721_odvmqr.jpg" alt="Automotive photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880332/_DSC0409-Enhanced-NR_bagt99.jpg" alt="Automotive photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880329/BOOTs-27_yhd806.jpg" alt="Automotive photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_1200/v1782880328/BOOTs-44_wn5qcg.jpg" alt="Automotive photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880323/_DSC0262_yygjui.jpg" alt="Automotive photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880322/_DSC0046_ryziar.jpg" alt="Automotive photography" loading="lazy"></div>
+          <div class="photo-slide"><img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1782880321/_DSC0279_fyosdp.jpg" alt="Automotive photography" loading="lazy"></div>
+        </div>
+        <button class="car-arrow car-next" aria-label="Next photo">&#8250;</button>
+      </div>
+      <div class="car-controls">
+        <button class="car-play" aria-label="Pause auto-rotation"><span></span><span></span></button>
+        <div class="car-dots" aria-label="Car photos"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="divider" aria-hidden="true">
+  <span class="d-line"></span>
+  <svg class="d-reel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="2.4"></circle><circle cx="12" cy="5.6" r="1.7"></circle><circle cx="12" cy="18.4" r="1.7"></circle><circle cx="5.6" cy="12" r="1.7"></circle><circle cx="18.4" cy="12" r="1.7"></circle></svg>
+  <span class="d-line"></span>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     6. CONTACT
+════════════════════════════════════════════ -->
+<section class="alt" id="contact" aria-label="Contact Carlos">
+  <div class="container">
+    <span class="eyebrow reveal">Get In Touch</span>
+    <h2 class="section-title reveal reveal-d1">Contact</h2>
+    <div class="gold-rule reveal reveal-d2"></div>
+
+    <div class="contact-grid">
+
+      <!-- Info -->
+      <div class="reveal reveal-d1">
+        <h3 class="contact-info-title">Let's make something great.</h3>
+        <p>Whether you're looking for a producer, editor, photographer, or creative partner — Carlos is open to conversations that lead somewhere meaningful. Based in Los Angeles, available worldwide.</p>
+
+        <div class="contact-links" style="margin-top: 1.5rem;">
+          <a href="mailto:carlosordonezjr06@gmail.com" class="contact-link">
+            <div class="contact-icon" aria-hidden="true">✉</div>
+            carlosordonezjr06@gmail.com
+          </a>
+          <!-- Tap-to-call — Google Voice -->
+          <a href="tel:+13233799906" class="contact-link">
+            <div class="contact-icon" aria-hidden="true">☎</div>
+            +1 (323) 379-9906 &nbsp;·&nbsp; Tap to Call
+          </a>
+          <div class="contact-link" style="cursor: default;">
+            <div class="contact-icon" style="font-size:10px;font-weight:700;" aria-hidden="true">LA</div>
+            Los Angeles, CA
+          </div>
+          <a href="https://instagram.com/cine.carlos" target="_blank" rel="noopener" class="contact-link">
+            <div class="contact-icon" aria-hidden="true">ig</div>
+            @cine.carlos
+          </a>
+          <a href="https://www.youtube.com/@Cine.Carlos" target="_blank" rel="noopener" class="contact-link">
+            <div class="contact-icon" aria-hidden="true">▶</div>
+            YouTube · @Cine.Carlos
+          </a>
+        </div>
+      </div>
+
+      <!-- Form — wired to Formspree, submits in place (no redirect) -->
+      <form
+        id="contactForm"
+        class="reveal reveal-d2"
+        action="https://formspree.io/f/xgojnveg"
+        method="POST"
+        aria-label="Contact form"
+      >
+        <input type="hidden" name="_subject" value="New inquiry — cine.carlos website">
+        <input type="hidden" name="formType" value="Contact">
+        <div class="form-group">
+          <label class="form-label" for="c-name">Name</label>
+          <input class="form-input" type="text" id="c-name" name="name" placeholder="Your full name" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="c-email">Email</label>
+          <input class="form-input" type="email" id="c-email" name="email" placeholder="your@email.com" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="c-type">Inquiry Type</label>
+          <select class="form-select" id="c-type" name="type">
+            <option value="">Select a service...</option>
+            <option>Film Producing</option>
+            <option>Video Editing</option>
+            <option>Photography</option>
+            <option>CAS Partnership</option>
+            <option>General Inquiry</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="c-msg">Message</label>
+          <textarea class="form-textarea" id="c-msg" name="message" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold" style="width: 100%;">Send Message</button>
+      </form>
+    </div>
+
+    <!-- BOOKING · CALENDLY — live inline widget -->
+    <div class="booking-wrap reveal">
+      <h3 class="booking-title">Book a Call</h3>
+      <p class="booking-note">Prefer to talk it through? Grab a time that works for you.</p>
+
+      <div class="calendly-inline-widget"
+           data-url="https://calendly.com/carlosordonezjr06/1-1-video-meeting?hide_event_type_details=1&hide_gdpr_banner=1&background_color=002d83&text_color=dbc324"
+           style="min-width:320px;height:700px;"></div>
+    </div>
+  </div>
+</section>
+<div class="divider alt" aria-hidden="true">
+  <span class="d-line"></span>
+  <svg class="d-reel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="2.4"></circle><circle cx="12" cy="5.6" r="1.7"></circle><circle cx="12" cy="18.4" r="1.7"></circle><circle cx="5.6" cy="12" r="1.7"></circle><circle cx="18.4" cy="12" r="1.7"></circle></svg>
+  <span class="d-line"></span>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     7. ABOUT
+════════════════════════════════════════════ -->
+<section id="about" aria-label="About Carlos">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- Image column -->
+      <div class="about-img-wrap reveal">
+        <!-- decorative offset frame (behind the photo) -->
+        <div class="about-frame" aria-hidden="true"></div>
+        <img src="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_800/v1783897060/IMG_2221_xwcap2.jpg"
+             alt="Carlos Ordonez — Film Producer, Editor, and Photographer"
+             class="about-photo" loading="lazy">
+
+        <div class="about-pills">
+          <span class="pill">Disney</span>
+          <span class="pill">Paramount</span>
+          <span class="pill">Universal</span>
+          <span class="pill">JEML Productions</span>
+          <span class="pill">48 Hour Film Project</span>
+          <span class="pill">CFC Award ×3</span>
+        </div>
+      </div>
+
+      <!-- Text column -->
+      <div class="about-body">
+        <span class="eyebrow reveal">About</span>
+        <h2 class="section-title reveal reveal-d1">About Carlos</h2>
+        <div class="gold-rule reveal reveal-d2"></div>
+
+        <p class="reveal reveal-d2">Carlos Ordonez is a Los Angeles-based <strong>Film Producer, Editor, and Photographer</strong> whose passion for filmmaking began on the backlot of Universal Studios. From an early age, he discovered that great films are built through collaboration, leadership, and creative problem-solving—principles that continue to define his work today.</p>
+
+        <p class="reveal reveal-d3">Carlos has contributed to feature films, independent productions, commercial campaigns, and branded content, collaborating with organizations including <strong>Disney, Paramount, JEML Productions, and Universal Studios Hollywood.</strong> As a producer, he specializes in transforming ideas into reality by coordinating crews, budgets, schedules, and every stage of production from development through delivery.</p>
+
+        <p class="reveal reveal-d3">His producing credits include <strong>Paletas Calientes</strong>, a three-time award-winning film at the Collaborative Filmmaking Competition (CFC), <strong>Le Monstre</strong> for the 48 Hour Film Project, <strong>Rocketman</strong> as Head Producer for JEML Productions, and <strong>Evergreen</strong> as Associate Producer.</p>
+
+        <p class="reveal reveal-d4">Currently studying Film at <strong>Los Angeles City College (LACC)</strong>, Carlos plans to transfer into the John H. Mitchell Business of Cinematic Arts Program at USC, combining business strategy with creative production.</p>
+
+        <p class="reveal reveal-d4">Beyond client work, Carlos is building <strong>Cameras and Students (CAS)</strong>, a media agency founded on the belief that filmmakers with nothing can make companies something.</p>
+
+        <a href="#contact" class="btn btn-gold reveal reveal-d4" style="margin-top: 1.5rem; display: inline-block;">Work With Me</a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="divider" aria-hidden="true">
+  <span class="d-line"></span>
+  <svg class="d-reel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="2.4"></circle><circle cx="12" cy="5.6" r="1.7"></circle><circle cx="12" cy="18.4" r="1.7"></circle><circle cx="5.6" cy="12" r="1.7"></circle><circle cx="18.4" cy="12" r="1.7"></circle></svg>
+  <span class="d-line"></span>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     8. CAS SHOWCASE
+════════════════════════════════════════════ -->
+<section id="cas" aria-label="Cameras and Students agency">
+  <div class="container">
+    <div class="cas-wrap reveal">
+      <span class="eyebrow" style="display: block; text-align: center;">The Agency</span>
+      <div class="cas-logo">CAS</div>
+      <p class="cas-full-name">Cameras and Students</p>
+      <div class="cas-divider" aria-hidden="true"></div>
+      <p class="cas-tagline">"Filmmakers with nothing making companies something."</p>
+      <p class="cas-desc">CAS is a Los Angeles media agency built to close the gap between emerging filmmakers and the businesses that need their vision. We offer full-service creative production rooted in hustle, authenticity, and cinematic craft — from independent films to Fortune 500 campaigns.</p>
+
+      <div class="cas-services">
+        <div class="cas-service">
+          <div class="cas-service-name">Independent Film</div>
+          <p class="cas-service-desc">Full creative support for indie productions from development through distribution.</p>
+        </div>
+        <div class="cas-service">
+          <div class="cas-service-name">Feature Production</div>
+          <p class="cas-service-desc">End-to-end producing for feature-length projects and long-form content.</p>
+        </div>
+        <div class="cas-service">
+          <div class="cas-service-name">Political Media</div>
+          <p class="cas-service-desc">Campaign ads, documentary media, and political storytelling that moves voters.</p>
+        </div>
+        <div class="cas-service">
+          <div class="cas-service-name">Commercial Content</div>
+          <p class="cas-service-desc">Branded video and photography for businesses of every size, built to convert.</p>
+        </div>
+        <div class="cas-service">
+          <div class="cas-service-name">Equipment Rentals</div>
+          <p class="cas-service-desc">Camera, lighting, and grip gear for productions at competitive rates.</p>
+        </div>
+        <div class="cas-service">
+          <div class="cas-service-name">Next Generation</div>
+          <p class="cas-service-desc">Mentorship and paid opportunities for the next wave of emerging filmmakers.</p>
+        </div>
+      </div>
+
+      <a href="#contact" class="btn btn-gold">Partner With CAS</a>
+    </div>
+  </div>
+</section>
+<div class="divider deep" aria-hidden="true">
+  <span class="d-line"></span>
+  <svg class="d-reel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="2.4"></circle><circle cx="12" cy="5.6" r="1.7"></circle><circle cx="12" cy="18.4" r="1.7"></circle><circle cx="5.6" cy="12" r="1.7"></circle><circle cx="18.4" cy="12" r="1.7"></circle></svg>
+  <span class="d-line"></span>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     9. FEEDBACK
+════════════════════════════════════════════ -->
+<section id="feedback" aria-label="Client and collaborator feedback">
+  <div class="container">
+    <span class="eyebrow reveal">Your Turn</span>
+    <h2 class="section-title reveal reveal-d1">Feedback</h2>
+    <div class="gold-rule reveal reveal-d2"></div>
+    <p class="reveal reveal-d2" style="max-width: 580px; margin-bottom: 0;">Worked with Carlos — on set, in the edit bay, or in front of the lens? Leave a few words about the experience.</p>
+
+    <!-- Leave feedback form -->
+    <div class="feedback-form-wrap reveal">
+      <h3 class="feedback-form-title">Leave Your Feedback</h3>
+      <form id="feedbackForm" action="https://formspree.io/f/xgojnveg" method="POST" aria-label="Feedback submission form">
+        <input type="hidden" name="_subject" value="New feedback — cine.carlos website">
+        <input type="hidden" name="formType" value="Feedback">
+        <div class="form-group">
+          <label class="form-label" for="f-name">Your Name</label>
+          <input class="form-input" type="text" id="f-name" name="name" placeholder="Full name" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="f-role">Role / Company</label>
+          <input class="form-input" type="text" id="f-role" name="role" placeholder="Your title or company">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="f-text">Your Feedback</label>
+          <textarea class="form-textarea" id="f-text" name="feedback" placeholder="Share your experience working with Carlos..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-outline" style="width: 100%;">Submit Feedback</button>
+      </form>
+    </div>
+  </div>
+</section>
+<div class="divider" aria-hidden="true">
+  <span class="d-line"></span>
+  <svg class="d-reel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="2.4"></circle><circle cx="12" cy="5.6" r="1.7"></circle><circle cx="12" cy="18.4" r="1.7"></circle><circle cx="5.6" cy="12" r="1.7"></circle><circle cx="18.4" cy="12" r="1.7"></circle></svg>
+  <span class="d-line"></span>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     10. SOCIALS / CONNECT
+════════════════════════════════════════════ -->
+<section class="alt" id="socials" aria-label="Social media">
+  <div class="container" style="text-align: center;">
+    <span class="eyebrow reveal">Follow The Journey</span>
+    <h2 class="section-title reveal reveal-d1">Let's Connect</h2>
+    <div class="gold-rule reveal reveal-d2" style="margin-left: auto; margin-right: auto;"></div>
+    <p class="reveal reveal-d2" style="max-width: 520px; margin: 0 auto;">New work, behind-the-scenes, and CAS updates — follow along wherever you spend your time.</p>
+
+    <div class="socials-grid" style="max-width: 560px; margin-left: auto; margin-right: auto;">
+      <a class="social-card reveal reveal-d1" href="https://instagram.com/cine.carlos" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        <span class="social-card-name">Instagram</span>
+        <span class="social-card-handle">@cine.carlos</span>
+      </a>
+      <a class="social-card reveal reveal-d2" href="https://www.youtube.com/@Cine.Carlos" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"></path></svg>
+        <span class="social-card-name">YouTube</span>
+        <span class="social-card-handle">@Cine.Carlos</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────────────────
+     FOOTER
+───────────────────────────────────────── -->
+<footer>
+  <div class="footer-inner">
+    <p class="footer-name">Carlos Ordonez</p>
+    <ul class="footer-nav" aria-label="Footer navigation">
+      <li><a href="#editing">Editing</a></li>
+      <li><a href="#producing">Producing</a></li>
+      <li><a href="#upcoming">Upcoming</a></li>
+      <li><a href="#photography">Photography</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#cas">CAS</a></li>
+      <li><a href="#feedback">Feedback</a></li>
+      <li><a href="#socials">Connect</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Carlos Ordonez &nbsp;·&nbsp; Los Angeles, CA &nbsp;·&nbsp; All Rights Reserved</p>
+    <p class="footer-copy" style="margin-top: 4px; font-size: 10.5px;">
+      Built with <span style="color: var(--gold);">CAS</span> &mdash; Cameras and Students
+    </p>
+  </div>
+</footer>
+
+<!-- ─────────────────────────────────────────
+     JAVASCRIPT
+───────────────────────────────────────── -->
+<script>
+  /* ── NAVBAR: add .scrolled class once user scrolls ── */
+  const navbar = document.getElementById('navbar');
+  const onScroll = () => navbar.classList.toggle('scrolled', window.scrollY > 50);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ── HAMBURGER MENU ── */
+  const hamburger   = document.getElementById('hamburger');
+  const mobileMenu  = document.getElementById('mobileMenu');
+
+  hamburger.addEventListener('click', () => {
+    const open = hamburger.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', open);
+    mobileMenu.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+
+  // Close mobile menu when any link is clicked
+  mobileMenu.querySelectorAll('.mobile-link').forEach(link => {
+    link.addEventListener('click', () => {
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      mobileMenu.classList.remove('open');
+      document.body.style.overflow = '';
+    });
+  });
+
+  // Close on Escape key
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      mobileMenu.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  });
+
+  /* ── ACTIVE NAV LINK (highlights on scroll) ── */
+  const sections    = document.querySelectorAll('section[id]');
+  const navAnchors  = document.querySelectorAll('.nav-links a');
+
+  const sectionObs = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navAnchors.forEach(a => {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+        });
+      }
+    });
+  }, { rootMargin: '-30% 0px -60% 0px', threshold: 0 });
+
+  sections.forEach(s => sectionObs.observe(s));
+
+  /* ── SCROLL REVEAL ── */
+  const revealEls  = document.querySelectorAll('.reveal');
+  const revealObs  = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        revealObs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+  revealEls.forEach(el => revealObs.observe(el));
+
+  /* ── TOAST NOTIFICATION ── */
+  const toastEl = document.getElementById('toast');
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    setTimeout(() => toastEl.classList.remove('show'), 3500);
+  }
+
+  /* ── FORMS: submit to Formspree in place (no redirect off the site) ── */
+  const wireForm = (form, successMsg) => {
+    if (!form) return;
+    form.addEventListener('submit', async e => {
+      e.preventDefault();
+      const btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true;
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+        if (res.ok) {
+          showToast(successMsg);
+          form.reset();
+        } else {
+          showToast('Something went wrong — please email Carlos directly.');
+        }
+      } catch (err) {
+        showToast('Network error — please try again.');
+      }
+      btn.disabled = false;
+    });
+  };
+  wireForm(document.getElementById('contactForm'), 'Message sent — Carlos will be in touch!');
+  wireForm(document.getElementById('feedbackForm'), 'Feedback received — thank you!');
+
+  /* ── VIDEO THUMBNAILS: load the player only when tapped ── */
+  document.querySelectorAll('.video-lite').forEach(el => {
+    const playVideo = () => {
+      if (el.querySelector('iframe')) return;
+      // hand this row to the viewer while they watch
+      const rowControls = el.closest('.carousel') ? el.closest('.carousel').nextElementSibling : null;
+      const rowPlay = rowControls ? rowControls.querySelector('.car-play') : null;
+      if (rowPlay && !rowPlay.classList.contains('paused')) rowPlay.click();
+      const f = document.createElement('iframe');
+      f.src = 'https://www.youtube.com/embed/' + el.dataset.video + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+      f.title = el.getAttribute('aria-label') || 'Video';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      f.allowFullscreen = true;
+      el.innerHTML = '';
+      el.appendChild(f);
+    };
+    el.addEventListener('click', playVideo);
+    el.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); playVideo(); }
+    });
+  });
+
+  /* ── PHOTO CAROUSELS: one per category — auto-slide + manual control ── */
+  const photoCarousels = {};
+  document.querySelectorAll('.photo-cat').forEach(cat => {
+    const track    = cat.querySelector('.photo-track');
+    const slides   = Array.from(track.children);
+    const dotsWrap = cat.querySelector('.car-dots');
+    const playBtn  = cat.querySelector('.car-play');
+    const calmMode = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let current = 0;
+    let playing = !calmMode;
+    let timer = null;
+    let resumeTimer = null;
+
+    const goTo = i => {
+      current = (i + slides.length) % slides.length;
+      const s = slides[current];
+      track.scrollTo({
+        left: s.offsetLeft + s.clientWidth / 2 - track.clientWidth / 2,
+        behavior: 'smooth'
+      });
+    };
+
+    const dots = slides.map((s, i) => {
+      const d = document.createElement('button');
+      d.className = 'car-dot';
+      d.setAttribute('aria-label', 'Go to photo ' + (i + 1));
+      d.addEventListener('click', () => { pauseForNow(); goTo(i); });
+      dotsWrap.appendChild(d);
+      return d;
+    });
+
+    const markCenter = () => {
+      const tr = track.getBoundingClientRect();
+      const cx = tr.left + tr.width / 2;
+      let best = 0, bd = Infinity;
+      slides.forEach((s, i) => {
+        const r = s.getBoundingClientRect();
+        const d = Math.abs(r.left + r.width / 2 - cx);
+        if (d < bd) { bd = d; best = i; }
+      });
+      current = best;
+      slides.forEach((s, i) => s.classList.toggle('centered', i === best));
+      dots.forEach((d, i) => d.classList.toggle('active', i === best));
+    };
+
+    const stop  = () => { clearInterval(timer); timer = null; };
+    const start = () => { stop(); if (playing && !cat.hidden) timer = setInterval(() => goTo(current + 1), 4000); };
+
+    const pauseForNow = () => {
+      stop();
+      clearTimeout(resumeTimer);
+      if (playing) resumeTimer = setTimeout(start, 7000);
+    };
+
+    track.addEventListener('scroll', () => requestAnimationFrame(markCenter), { passive: true });
+    window.addEventListener('resize', markCenter);
+    track.addEventListener('touchstart', pauseForNow, { passive: true });
+    track.addEventListener('wheel', pauseForNow, { passive: true });
+
+    cat.querySelector('.car-prev').addEventListener('click', () => { pauseForNow(); goTo(current - 1); });
+    cat.querySelector('.car-next').addEventListener('click', () => { pauseForNow(); goTo(current + 1); });
+
+    const box = cat.querySelector('.photo-carousel');
+    box.addEventListener('mouseenter', stop);
+    box.addEventListener('mouseleave', () => { if (playing) start(); });
+
+    playBtn.addEventListener('click', () => {
+      playing = !playing;
+      playBtn.classList.toggle('paused', !playing);
+      playBtn.setAttribute('aria-label', playing ? 'Pause auto-rotation' : 'Play auto-rotation');
+      clearTimeout(resumeTimer);
+      playing ? start() : stop();
+    });
+    if (!playing) playBtn.classList.add('paused');
+
+    // photos load lazily — recentre as their widths settle in
+    track.querySelectorAll('img').forEach(img => img.addEventListener('load', markCenter));
+
+    markCenter();
+    start();
+
+    photoCarousels[cat.id] = {
+      refresh: () => { markCenter(); start(); },
+      stop
+    };
+  });
+
+  /* ── PHOTOGRAPHY CATEGORY TABS ── */
+  const photoTabs = document.querySelectorAll('.photo-tab');
+  const photoCats = document.querySelectorAll('.photo-cat');
+  photoTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      photoTabs.forEach(t => {
+        const active = t === tab;
+        t.classList.toggle('active', active);
+        t.setAttribute('aria-selected', active);
+      });
+      photoCats.forEach(c => {
+        const show = c.id === 'cat-' + tab.dataset.cat;
+        c.hidden = !show;
+        const api = photoCarousels[c.id];
+        if (api) show ? api.refresh() : api.stop();
+      });
+    });
+  });
+
+  /* ── INTRO: the slate claps shut as you scroll ── */
+  const introWrap = document.getElementById('intro');
+  if (introWrap) {
+    const introSticky = introWrap.querySelector('.intro-sticky');
+    const slate = introWrap.querySelector('.intro-slate');
+    const arm   = introWrap.querySelector('.clapper-arm');
+    const flash = introWrap.querySelector('.intro-flash');
+
+    const OPEN_ANGLE = -30;   // how far the clapper sits open
+    const SHUT_AT    = 0.42;  // scroll progress where it snaps closed
+
+    const animateIntro = () => {
+      const total = introWrap.offsetHeight - window.innerHeight;
+      const progress = Math.min(1, Math.max(0, -introWrap.getBoundingClientRect().top / total));
+
+      // clapper accelerates shut, then stays closed
+      const t = Math.min(1, progress / SHUT_AT);
+      const eased = t * t * t;
+      arm.setAttribute('transform', 'rotate(' + (OPEN_ANGLE * (1 - eased)) + ' 60 104)');
+
+      // impact: quick jolt + gold flash right on the clap
+      let jolt = 0;
+      if (progress > SHUT_AT && progress < SHUT_AT + 0.07) {
+        jolt = Math.sin(((progress - SHUT_AT) / 0.07) * Math.PI);
+      }
+      slate.style.transform = 'translateY(' + (jolt * 7) + 'px) scale(' + (1 + progress * 0.16) + ')';
+      flash.style.opacity = jolt * 0.85;
+
+      introSticky.style.opacity = progress < 0.6 ? 1 : Math.max(0, 1 - (progress - 0.6) / 0.4);
+    };
+    window.addEventListener('scroll', animateIntro, { passive: true });
+    window.addEventListener('resize', animateIntro);
+    animateIntro();
+  }
+
+  /* ── VIDEO CAROUSELS (Reels + Long-Form): auto-rotate, but you can
+     always take over. Autoplay pauses on hover, swipe, arrow click, and
+     the play/pause button; it picks itself back up after 7s of quiet.
+  ── */
+  const initVideoCarousel = (trackId, dotsId, playId) => {
+    const track = document.getElementById(trackId);
+    if (!track) return;
+    const ROTATE_EVERY = 4000; // milliseconds per card
+
+    const carCards = Array.from(track.children);
+    const dotsWrap = document.getElementById(dotsId);
+    const playBtn  = document.getElementById(playId);
+    const carousel = track.closest('.carousel');
+    const calm     = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let current = 0;
+    let playing = !calm;
+    let timer = null;
+    let resumeTimer = null;
+
+    const goTo = i => {
+      current = (i + carCards.length) % carCards.length;
+      const c = carCards[current];
+      track.scrollTo({
+        left: c.offsetLeft + c.clientWidth / 2 - track.clientWidth / 2,
+        behavior: 'smooth'
+      });
+    };
+
+    const dots = carCards.map((c, i) => {
+      const d = document.createElement('button');
+      d.className = 'car-dot';
+      d.setAttribute('aria-label', 'Go to project ' + (i + 1));
+      d.addEventListener('click', () => { pauseForNow(); goTo(i); });
+      dotsWrap.appendChild(d);
+      return d;
+    });
+
+    const markCenter = () => {
+      const tr = track.getBoundingClientRect();
+      const cx = tr.left + tr.width / 2;
+      let best = 0, bd = Infinity;
+      carCards.forEach((c, i) => {
+        const r = c.getBoundingClientRect();
+        const d = Math.abs(r.left + r.width / 2 - cx);
+        if (d < bd) { bd = d; best = i; }
+      });
+      current = best;
+      carCards.forEach((c, i) => c.classList.toggle('centered', i === best));
+      dots.forEach((d, i) => d.classList.toggle('active', i === best));
+    };
+
+    const stop  = () => { clearInterval(timer); timer = null; };
+    const start = () => { stop(); if (playing) timer = setInterval(() => goTo(current + 1), ROTATE_EVERY); };
+
+    // any manual interaction hands control to the visitor
+    const pauseForNow = () => {
+      stop();
+      clearTimeout(resumeTimer);
+      if (playing) resumeTimer = setTimeout(start, 7000);
+    };
+
+    track.addEventListener('scroll', () => requestAnimationFrame(markCenter), { passive: true });
+    window.addEventListener('resize', markCenter);
+    track.addEventListener('touchstart', pauseForNow, { passive: true });
+    track.addEventListener('wheel', pauseForNow, { passive: true });
+
+    carousel.querySelector('.car-prev').addEventListener('click', () => { pauseForNow(); goTo(current - 1); });
+    carousel.querySelector('.car-next').addEventListener('click', () => { pauseForNow(); goTo(current + 1); });
+
+    carousel.addEventListener('mouseenter', stop);
+    carousel.addEventListener('mouseleave', () => { if (playing) start(); });
+
+    playBtn.addEventListener('click', () => {
+      playing = !playing;
+      playBtn.classList.toggle('paused', !playing);
+      playBtn.setAttribute('aria-label', playing ? 'Pause auto-rotation' : 'Play auto-rotation');
+      clearTimeout(resumeTimer);
+      playing ? start() : stop();
+    });
+    if (!playing) playBtn.classList.add('paused');
+
+    markCenter();
+    start();
+  };
+  initVideoCarousel('editTrack', 'editDots', 'editPlay');
+
+  /* ── SECTION TRANSITIONS: reveal fast, reel spins with scroll ── */
+  const dividers = document.querySelectorAll('.divider');
+  if (dividers.length) {
+    const divObs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+    }, { threshold: 0.35 });
+    dividers.forEach(d => divObs.observe(d));
+
+    const spinReels = () => {
+      const vh = window.innerHeight;
+      dividers.forEach(d => {
+        const r = d.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > vh) return;
+        const progress = 1 - (r.top / vh);
+        const reel = d.querySelector('.d-reel');
+        if (reel) reel.style.transform = 'rotate(' + (progress * 200) + 'deg)';
+      });
+    };
+    window.addEventListener('scroll', () => requestAnimationFrame(spinReels), { passive: true });
+    spinReels();
+  }
+</script>
+
+<!-- Calendly badge widget begin -->
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+<script type="text/javascript">window.onload = function() { Calendly.initBadgeWidget({ url: 'https://calendly.com/carlosordonezjr06/1-1-video-meeting?hide_event_type_details=1&hide_gdpr_banner=1&background_color=002d83&text_color=dbc324', text: 'Schedule time with me', color: '#252525', textColor: '#ffce8e', branding: true }); }</script>
+<!-- Calendly badge widget end -->
+
+</body>
+</html>
