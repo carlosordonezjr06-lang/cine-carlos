@@ -1,0 +1,28 @@
+{
+  "name": "Cine.Carlos — Carlos Ordonez",
+  "short_name": "Cine.Carlos",
+  "description": "Portfolio of Carlos Ordonez — Los Angeles-based film producer, editor, and photographer.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050D1C",
+  "theme_color": "#050D1C",
+  "icons": [
+    {
+      "src": "https://res.cloudinary.com/r3xyiutf/image/upload/c_fill,g_face,w_192,h_192/v1783897060/IMG_2221_xwcap2.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://res.cloudinary.com/r3xyiutf/image/upload/c_fill,g_face,w_512,h_512/v1783897060/IMG_2221_xwcap2.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "https://res.cloudinary.com/r3xyiutf/image/upload/c_fill,g_face,w_512,h_512/v1783897060/IMG_2221_xwcap2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

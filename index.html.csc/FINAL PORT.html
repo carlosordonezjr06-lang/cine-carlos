@@ -15,6 +15,15 @@
   <meta property="og:image" content="https://res.cloudinary.com/r3xyiutf/image/upload/f_auto,q_auto,w_1200/v1783897060/IMG_2221_xwcap2.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
+  <!-- Installable app (PWA): lets visitors add the site to their phone's home screen -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#050D1C">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Cine.Carlos">
+  <link rel="apple-touch-icon" href="https://res.cloudinary.com/r3xyiutf/image/upload/c_fill,g_face,w_180,h_180/v1783897060/IMG_2221_xwcap2.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -2385,6 +2394,12 @@
 <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 <script type="text/javascript">window.onload = function() { Calendly.initBadgeWidget({ url: 'https://calendly.com/carlosordonezjr06/1-1-video-meeting?hide_event_type_details=1&hide_gdpr_banner=1&background_color=002d83&text_color=dbc324', text: 'Schedule time with me', color: '#252525', textColor: '#ffce8e', branding: true }); }</script>
 <!-- Calendly badge widget end -->
+
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('sw.js'));
+  }
+</script>
 
 </body>
 </html>
